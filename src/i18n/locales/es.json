@@ -1,0 +1,268 @@
+{
+  "language": {
+    "label": "Idioma",
+    "switchTo": "Cambiar a",
+    "names": {
+      "es": "Español",
+      "en": "Inglés",
+      "ru": "Ruso"
+    }
+  },
+  "nav": {
+    "aria": "Navegación principal",
+    "brandHome": "Érase, inicio",
+    "library": "Biblioteca",
+    "genres": "Géneros",
+    "how": "Cómo funciona",
+    "support": "Apoya",
+    "login": "Entrar",
+    "signup": "Pedir acceso",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "announce": "Érase es gratis para usuarios",
+    "donations": "Se aceptan donaciones"
+  },
+  "hero": {
+    "eyebrow": "Biblioteca de usuarios · Desde 2024",
+    "titleLine": "Los libros circulan.",
+    "titleAccent": "Las historias se quedan.",
+    "lead": "Una biblioteca privada donde subimos, descargamos y leemos libros juntos. Sin anuncios, sin ruido: sostenida de mi bolsillo y con las donaciones de quien quiera sumar.",
+    "explore": "Explorar la biblioteca",
+    "how": "Cómo funciona",
+    "statsAria": "Datos actuales de la biblioteca",
+    "titles": "Títulos",
+    "readers": "Lectores",
+    "languages": "Idiomas",
+    "projectNote": "Proyecto personal, sin fines de lucro.",
+    "donateLink": "Donar mantiene la biblioteca viva.",
+    "showcaseAria": "Portadas recientes de la biblioteca",
+    "latest": "Últimos agregados",
+    "volume": "Vol. 07",
+    "stamp": "Ex libris",
+    "year": "MMXXVI"
+  },
+  "ticker": {
+    "items": ["Subir", "Descargar", "Leer", "Recomendar", "Donar", "Compartir"]
+  },
+  "featured": {
+    "eyebrow": "Selección de la semana",
+    "title": "Libros que están pasando de mano en mano",
+    "lead": "Elegidos por la gente que ya los leyó y los dejó en la estantería común.",
+    "seeAll": "Ver todos",
+    "read": "Leer",
+    "genres": ["Narrativa", "Ficción", "Viajes", "Romance"]
+  },
+  "categories": {
+    "eyebrow": "Un libro para cada momento",
+    "titleBefore": "¿Qué te apetece",
+    "titleEmphasis": "leer",
+    "titleAfter": "hoy?",
+    "lead": "Explora por géneros y deja que la curiosidad haga el resto. El catálogo crece con cada libro que sube un usuario.",
+    "followInstinct": "Sigue tu instinto",
+    "titlesCount": "títulos",
+    "items": [
+      { "name": "Ficción", "count": "4.280" },
+      { "name": "Romance", "count": "2.940" },
+      { "name": "Ciencia ficción", "count": "1.620" },
+      { "name": "Misterio", "count": "2.110" },
+      { "name": "Ensayo", "count": "1.480" },
+      { "name": "Infantil", "count": "3.050" },
+      { "name": "Aventuras", "count": "1.870" },
+      { "name": "Arte y diseño", "count": "960" }
+    ]
+  },
+  "benefits": {
+    "eyebrow": "Leer, pero mejor",
+    "title": "Todo lo necesario. Nada que distraiga.",
+    "lead": "Una plataforma pensada para volver al placer sencillo de perderse en un buen libro.",
+    "items": [
+      {
+        "title": "Curaduría entre usuarios",
+        "text": "Nada de listas infinitas. Cada recomendación viene de alguien que ya leyó el libro y quiere que circule.",
+        "note": "Hecho a mano"
+      },
+      {
+        "title": "Una biblioteca que crece",
+        "text": "Subimos EPUB y PDF, cuidamos portadas y metadatos, y el catálogo se renueva cada semana con lo que trae la comunidad.",
+        "note": "+2.000 títulos"
+      },
+      {
+        "title": "Leer sin ruido",
+        "text": "Sin anuncios ni pop-ups. Ajusta letra, fondo y ritmo para que cada página se sienta tuya, también sin conexión.",
+        "note": "Tu espacio, tu ritmo"
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Fácil, de verdad",
+    "title": "De “no sé qué leer” a “un capítulo más”",
+    "lead": "Tres pasos y una historia esperándote al otro lado.",
+    "createAccount": "Crear mi cuenta gratis",
+    "steps": [
+      {
+        "title": "Súbelo",
+        "text": "Arrastra un EPUB o PDF. Se guarda con portada, autor y género listos para compartir."
+      },
+      {
+        "title": "Descárgalo",
+        "text": "Explora por género o recomendación y llévate el libro a tu lector, tablet o móvil."
+      },
+      {
+        "title": "Léelo",
+        "text": "Abre en el lector web, subraya y retoma exactamente donde lo dejaste."
+      }
+    ]
+  },
+  "reader": {
+    "mockAria": "Vista del lector digital de Érase con una página del capítulo 7",
+    "chapter": "Capítulo 7 · El umbral",
+    "pageTitle": "Donde empiezan los caminos",
+    "excerpt": "Al doblar la última esquina, Vera comprendió que algunos lugares no aparecen en los mapas. Se reconocen por la forma en que cambia el aire, por el silencio que dejan las palabras cuando ya no hacen falta. La casa estaba allí, roja contra el cielo de agosto, esperándola como esperan las historias antes de ser contadas.",
+    "progress": "68%",
+    "eyebrow": "Tu rincón de lectura",
+    "title": "Una página que se adapta a ti",
+    "lead": "Diseñamos cada detalle para que desaparezca la pantalla y solo quede la historia.",
+    "discover": "Descubrir el lector",
+    "features": [
+      { "key": "Aa", "text": "Tipografía y tamaño a tu gusto" },
+      { "key": "EN", "text": "Lectura en inglés o español" },
+      { "key": "◐", "text": "Modo claro y nocturno" },
+      { "key": "¶", "text": "Subraya y guarda tus ideas" },
+      { "key": "↓", "text": "Lectura sin conexión" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "La comunidad lo cuenta mejor",
+    "title": "Lectores que encontraron su próxima historia",
+    "lead": "Personas que ya hicieron de Érase su lugar para leer.",
+    "items": [
+      {
+        "quote": "Volví a leer antes de dormir en vez de mirar el móvil. Las recomendaciones cambian según lo último que leo.",
+        "name": "Lucía M.",
+        "detail": "Lectora desde 2024"
+      },
+      {
+        "quote": "Descubrí autoras que nunca habría encontrado solo. La biblioteca de usuarios funciona de verdad.",
+        "name": "Diego R.",
+        "detail": "47 libros terminados"
+      },
+      {
+        "quote": "El lector es precioso y muy cómodo. Subrayo frases, sigo en el metro y retomo justo donde estaba.",
+        "name": "Marina G.",
+        "detail": "Donante de la biblioteca"
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "Transparencia total",
+    "titleLine": "Esto sale de mi bolsillo.",
+    "titleAccent": "Tú puedes hacer que dure.",
+    "lead": "No hay anuncios, suscripciones ni letra pequeña. El servidor, los libros y las horas las pago yo; las donaciones solo ayudan a que la biblioteca siga abierta para todos.",
+    "facts": [
+      { "value": "100%", "label": "sin fines de lucro" },
+      { "value": "0", "label": "anuncios en la app" },
+      { "value": "320", "label": "usuarios leyendo" }
+    ],
+    "cardEyebrow": "Apoya la biblioteca",
+    "chooseAmount": "Elige un monto",
+    "amountAria": "Monto de donación",
+    "amounts": {
+      "ten": "S/ 10",
+      "twentyFive": "S/ 25",
+      "fifty": "S/ 50",
+      "other": "Otra"
+    },
+    "donateYape": "Donar {amount} por Yape",
+    "paypal": "PayPal",
+    "note": "Cada aporte paga servidor y libros nuevos. Gracias, de verdad."
+  },
+  "newsletter": {
+    "eyebrow": "Cartas desde la biblioteca",
+    "titleLine": "Un correo bonito.",
+    "titleAccent": "Una vez a la semana.",
+    "lead": "Novedades, listas inesperadas y recomendaciones de personas que leen de verdad. Cero ruido.",
+    "sent": "Listo. Te escribiré pronto desde la biblioteca.",
+    "email": "Tu correo",
+    "emailPlaceholder": "tuemail@ejemplo.com",
+    "submit": "Quiero recibirla",
+    "accept": "Acepto recibir historias y novedades. Puedo darme de baja cuando quiera.",
+    "note": "Se disfruta mejor con café.",
+    "recommendEyebrow": "¿Tienes un libro para compartir?",
+    "recommendTitle": "Súbelo a la estantería común",
+    "recommendAction": "Enviar una recomendación"
+  },
+  "footer": {
+    "description": "Historias para leer despacio, recordar mucho y recomendar sin parar.",
+    "socialAria": "Redes sociales",
+    "columns": [
+      {
+        "title": "Descubre",
+        "links": ["Catálogo", "Novedades", "Más leídos", "Premios y selecciones"]
+      },
+      {
+        "title": "Érase",
+        "links": ["Cómo funciona", "Nuestra historia", "Comunidad", "Trabaja con nosotros"]
+      },
+      {
+        "title": "Ayuda",
+        "links": ["Centro de ayuda", "Dispositivos", "Contacto", "Donar"]
+      }
+    ],
+    "legal": "© 2026 Érase Lectura · Hecho con libros y cariño.",
+    "privacy": "Privacidad",
+    "cookies": "Cookies",
+    "terms": "Términos"
+  },
+  "auth": {
+    "brandHome": "Érase, inicio",
+    "backToLibrary": "Volver a la biblioteca",
+    "login": {
+      "kicker": "Érase / Cuenta",
+      "titleLine": "Vuelve a tu",
+      "titleAccent": "ritmo.",
+      "lead": "Ingresa para retomar tus lecturas, tus subrayados y los libros que guardaste.",
+      "quote": "Un lector vive mil vidas antes de morir.",
+      "caption": "George R. R. Martin · préstamo de la biblioteca",
+      "email": "Correo",
+      "password": "Contraseña",
+      "emailPlaceholder": "tuemail@ejemplo.com",
+      "remember": "Recordarme",
+      "forgot": "¿Olvidaste tu contraseña?",
+      "validation": "Completa tu correo y contraseña para continuar.",
+      "welcome": "Bienvenido",
+      "sessionStarted": "Sesión iniciada.",
+      "error": "No se pudo iniciar sesión.",
+      "redirectUnavailable": "La dirección de la app no está configurada.",
+      "submitting": "Entrando…",
+      "submit": "Entrar",
+      "noAccount": "¿Aún no tienes cuenta?",
+      "createAccount": "Crear cuenta"
+    },
+    "register": {
+      "kicker": "Érase / Nuevo perfil",
+      "titleLine": "Hazlo",
+      "titleAccent": "tuyo.",
+      "lead": "Crea tu cuenta para subir libros, descargarlos y guardar tu progreso de lectura.",
+      "quote": "Los libros son espejos: solo ves en ellos lo que ya llevas dentro.",
+      "caption": "Carlos Ruiz Zafón · La sombra del viento",
+      "name": "Nombre",
+      "namePlaceholder": "Cómo te llamas",
+      "email": "Correo",
+      "emailPlaceholder": "tuemail@ejemplo.com",
+      "password": "Contraseña",
+      "confirm": "Confirmar",
+      "passwordPlaceholder": "••••••••",
+      "terms": "Acepto los términos y condiciones y la política de privacidad.",
+      "validation": "Completa todos los campos para crear tu cuenta.",
+      "passwordMismatch": "Las contraseñas no coinciden.",
+      "termsRequired": "Acepta los términos para continuar.",
+      "created": "Cuenta creada. Bienvenido",
+      "error": "No se pudo crear la cuenta.",
+      "redirectUnavailable": "La dirección de la app no está configurada.",
+      "submitting": "Creando…",
+      "submit": "Crear cuenta",
+      "hasAccount": "¿Ya tienes cuenta?",
+      "login": "Iniciar sesión"
+    }
+  }
+}
