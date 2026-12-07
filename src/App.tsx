@@ -6,7 +6,7 @@ import { useI18n } from './i18n/I18nProvider';
 
 export default function App() {
   const { transitionPhase } = useI18n();
-
+// comentario de prueba
   return (
     <div
       className={`i18n-shell language-${transitionPhase}`}
